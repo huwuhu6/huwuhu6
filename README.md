@@ -25,11 +25,7 @@ I like figuring out how things work by building them myself. Lately, I've starte
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/huwuhu6/FZU-Policy-RAG">FZU-Policy-RAG</a></strong><br>
-      A tool for looking up university policies and checking the source documents.
-    </td>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <strong><a href="https://github.com/huwuhu6/claudecode-chat-parser">claudecode-<wbr>chat-<wbr>parser</a></strong><br>
       Turn Claude Code logs into readable conversations in Markdown or JSON.
     </td>
